@@ -1,6 +1,6 @@
 # Cardiovascular Disease Risk Prediction
 
-Predicting cardiovascular disease risk from lifestyle and health survey data (BRFSS-style, ~300K records), built as a data science capstone during my SIWES internship.
+Predicting cardiovascular disease risk from lifestyle and health survey data (BRFSS-style, ~300K records)
 
 **[Kaggle Notebook](https://www.kaggle.com/code/ibrahimamoo/cardiovascular-disease-risk-prediction)**
 
